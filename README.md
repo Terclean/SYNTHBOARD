@@ -1,5 +1,7 @@
 # SYNTHBOARD
 
+[![License: MITNC](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 SYNTHBOARD is a browser-based modular synthesizer and ambient studio powered by the Web Audio API and built with Vite and vanilla JavaScript. It combines a zoomable freeform Studio workspace with a dedicated virtual Eurorack mode.
 
 ## Live Demo
@@ -112,5 +114,5 @@ The repository includes `.github/workflows/deploy.yml` and `vite.config.js` (`ba
 ## Contributing & License
 
 - See [CONTRIBUTING.md](CONTRIBUTING.md) for development workflow and preset guidelines.
-- Licensed under the [MIT License](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for external font and dependency notices.
+- Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for external font and dependency notices.
 - Detailed German technical and user documentation is available in [HANDBUCH.md](HANDBUCH.md) and inside the in-app manual (`H`).
